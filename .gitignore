@@ -37,3 +37,7 @@ build/
 
 ### Mac OS ###
 .DS_Store
+### Trabalho ###
+bin/
+arquivos/
+trabalho-copia-arquivos.zip

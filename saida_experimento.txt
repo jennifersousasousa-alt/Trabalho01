@@ -1,0 +1,63 @@
+Gerando 10 arquivos aleatórios entre 1 MB e 10 MB (semente 2026)...
+  arquivos\origem\arquivo01.bin  6,57 MB
+  arquivos\origem\arquivo02.bin  4,61 MB
+  arquivos\origem\arquivo03.bin  4,23 MB
+  arquivos\origem\arquivo04.bin  2,28 MB
+  arquivos\origem\arquivo05.bin  8,78 MB
+  arquivos\origem\arquivo06.bin  4,58 MB
+  arquivos\origem\arquivo07.bin  4,20 MB
+  arquivos\origem\arquivo08.bin  8,70 MB
+  arquivos\origem\arquivo09.bin  9,40 MB
+  arquivos\origem\arquivo10.bin  4,99 MB
+Total: 58,34 MB
+Calculando o SHA-256 dos arquivos originais...
+Executando a rodada de aquecimento (não entra na média)...
+Rodada  1 concluída e verificada:  Processo = 365,882 ms  Thread = 76,418 ms
+Rodada  2 concluída e verificada:  Thread = 66,761 ms  Processo = 344,559 ms
+Rodada  3 concluída e verificada:  Processo = 350,317 ms  Thread = 55,954 ms
+Rodada  4 concluída e verificada:  Thread = 65,935 ms  Processo = 359,779 ms
+Rodada  5 concluída e verificada:  Processo = 355,396 ms  Thread = 182,454 ms
+Rodada  6 concluída e verificada:  Thread = 55,417 ms  Processo = 411,131 ms
+Rodada  7 concluída e verificada:  Processo = 400,960 ms  Thread = 58,608 ms
+Rodada  8 concluída e verificada:  Thread = 96,291 ms  Processo = 360,047 ms
+Rodada  9 concluída e verificada:  Processo = 356,877 ms  Thread = 61,788 ms
+Rodada 10 concluída e verificada:  Thread = 113,958 ms  Processo = 347,137 ms
+
+RESULTADOS DO EXPERIMENTO
+=========================
+Sistema operacional : Windows 11 10.0 (amd64)
+Java                : Java 25.0.4.1 (Oracle Corporation)
+Processadores       : 8
+Arquivos copiados   : 10 (total de 58,34 MB)
+Rodadas medidas     : 10 (mais 1 rodada de aquecimento)
+
+TEMPO DE CADA RODADA (ms)
+=========================
+Rodada                Executou primeiro   Processo (ms)     Thread (ms)
+----------------------------------------------------------------------
+1                             Processo         365,882          76,418
+2                               Thread         344,559          66,761
+3                             Processo         350,317          55,954
+4                               Thread         359,779          65,935
+5                             Processo         355,396         182,454
+6                               Thread         411,131          55,417
+7                             Processo         400,960          58,608
+8                               Thread         360,047          96,291
+9                             Processo         356,877          61,788
+10                              Thread         347,137         113,958
+
+ESTATÍSTICAS (ms)
+=================
+Estatística              Processo (ms)     Thread (ms)
+------------------------------------------------------
+Média                          365,209          83,359
+Desvio padrão                   22,569          39,666
+Menor tempo                    344,559          55,417
+Maior tempo                    411,131         182,454
+Média por arquivo               36,521           8,336
+
+COMPARAÇÃO
+==========
+A versão Thread foi 4,38 vezes mais rápida que a versão Processo (média de 83,359 ms contra 365,209 ms).
+
+Resultados salvos em resultados.csv

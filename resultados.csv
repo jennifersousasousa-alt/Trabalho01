@@ -1,0 +1,21 @@
+﻿Rodada;Executou primeiro;Processo (ms);Thread (ms)
+1;Processo;365,882;76,418
+2;Thread;344,559;66,761
+3;Processo;350,317;55,954
+4;Thread;359,779;65,935
+5;Processo;355,396;182,454
+6;Thread;411,131;55,417
+7;Processo;400,960;58,608
+8;Thread;360,047;96,291
+9;Processo;356,877;61,788
+10;Thread;347,137;113,958
+
+Estatística;Processo (ms);Thread (ms)
+Média;365,209;83,359
+Desvio padrão;22,569;39,666
+Menor tempo;344,559;55,417
+Maior tempo;411,131;182,454
+Média por arquivo;36,521;8,336
+
+Versão mais rápida;Thread
+Razão entre as médias (mais lenta / mais rápida);4,381
